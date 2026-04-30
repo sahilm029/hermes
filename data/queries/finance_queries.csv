@@ -1,0 +1,501 @@
+query,label
+Give me a brief about NPA.,SIMPLE
+Define TDS.,SIMPLE
+Can you explain what UPI is?,SIMPLE
+I want to know about a bluechip fund.,SIMPLE
+What do you mean by HRA?,SIMPLE
+Could you define SIP for me?,SIMPLE
+I want to know about a savings account.,SIMPLE
+Could you define credit limit for me?,SIMPLE
+Give me a brief about a fixed deposit.,SIMPLE
+Give me a brief about reverse repo rate.,SIMPLE
+What do you mean by minimum due?,SIMPLE
+Tell me about a liquid fund.,SIMPLE
+Tell me about PAN card.,SIMPLE
+"Hey, what is nifty?",SIMPLE
+I want to know about CVV.,SIMPLE
+What exactly is KYC?,SIMPLE
+Give me a brief about EMI.,SIMPLE
+Give me a brief about KYC.,SIMPLE
+What is the full form of a personal loan?,SIMPLE
+What is the full form of NPA?,SIMPLE
+What is minimum due?,SIMPLE
+Can you explain what PPF interest rate is?,SIMPLE
+Tell me about credit score.,SIMPLE
+What do you mean by a recurring deposit?,SIMPLE
+What exactly is IMPS?,SIMPLE
+What is the full form of KYC?,SIMPLE
+Define PPF interest rate.,SIMPLE
+I want to know about a liquid fund.,SIMPLE
+What is the full form of reverse repo rate?,SIMPLE
+Define GST.,SIMPLE
+Give me a brief about ITR.,SIMPLE
+"Hey, what is credit score?",SIMPLE
+Can you explain what inflation is?,SIMPLE
+What exactly is RTGS?,SIMPLE
+Tell me about a savings account.,SIMPLE
+I want to know about a car loan.,SIMPLE
+Define a car loan.,SIMPLE
+Could you define CIBIL score for me?,SIMPLE
+I want to know about a recurring deposit.,SIMPLE
+Define CIBIL score.,SIMPLE
+What is RTGS?,SIMPLE
+What do you mean by credit score?,SIMPLE
+What do you mean by inflation?,SIMPLE
+What do you mean by repo rate?,SIMPLE
+Could you define trading account for me?,SIMPLE
+Could you define EMI for me?,SIMPLE
+Give me a brief about NEFT.,SIMPLE
+Can you explain what minimum due is?,SIMPLE
+Define a debt fund.,SIMPLE
+Give me a brief about MICR code.,SIMPLE
+What is a liquid fund?,SIMPLE
+"Hey, what is TDS?",SIMPLE
+Can you explain what HRA is?,SIMPLE
+Tell me about RTGS.,SIMPLE
+Could you define TDS for me?,SIMPLE
+Tell me about EMI.,SIMPLE
+I want to know about ITR.,SIMPLE
+Can you explain what GST is?,SIMPLE
+Can you explain what PAN card is?,SIMPLE
+What exactly is UPI?,SIMPLE
+What do you mean by TDS?,SIMPLE
+What do you mean by GST?,SIMPLE
+I want to know about MICR code.,SIMPLE
+Tell me about IFSC code.,SIMPLE
+Tell me about minimum due.,SIMPLE
+What exactly is CVV?,SIMPLE
+What is GST?,SIMPLE
+Can you explain what a mutual fund is?,SIMPLE
+What do you mean by LTA?,SIMPLE
+"Hey, what is EMI?",SIMPLE
+Define a liquid fund.,SIMPLE
+What exactly is inflation?,SIMPLE
+What is the full form of credit limit?,SIMPLE
+Give me a brief about repo rate.,SIMPLE
+Define HRA.,SIMPLE
+What exactly is NPA?,SIMPLE
+What is the full form of minimum due?,SIMPLE
+What is nifty?,SIMPLE
+"Hey, what is RTGS?",SIMPLE
+What is the full form of UPI?,SIMPLE
+Could you define an index fund for me?,SIMPLE
+What do you mean by ITR?,SIMPLE
+What exactly is demat account?,SIMPLE
+Define UPI.,SIMPLE
+Can you explain what TDS is?,SIMPLE
+Define LTA.,SIMPLE
+What is a debt fund?,SIMPLE
+Define a mutual fund.,SIMPLE
+What is IFSC code?,SIMPLE
+Tell me about TDS.,SIMPLE
+"Hey, what is GST?",SIMPLE
+What is the full form of inflation?,SIMPLE
+What is credit limit?,SIMPLE
+"Hey, what is minimum due?",SIMPLE
+Tell me about inflation.,SIMPLE
+What is the full form of GST?,SIMPLE
+Could you define UPI for me?,SIMPLE
+I want to know about TDS.,SIMPLE
+What exactly is a liquid fund?,SIMPLE
+What is the full form of a recurring deposit?,SIMPLE
+What is a recurring deposit?,SIMPLE
+Give me a brief about LTA.,SIMPLE
+What exactly is ITR?,SIMPLE
+What is the full form of a mutual fund?,SIMPLE
+Tell me about a recurring deposit.,SIMPLE
+What do you mean by MICR code?,SIMPLE
+What is the full form of a fixed deposit?,SIMPLE
+Define RTGS.,SIMPLE
+What is TDS?,SIMPLE
+I want to know about EMI.,SIMPLE
+Can you explain what demat account is?,SIMPLE
+Can you explain what Aadhar card link is?,SIMPLE
+I want to know about SIP.,SIMPLE
+"Hey, what is ITR?",SIMPLE
+What exactly is nifty?,SIMPLE
+What exactly is CIBIL score?,SIMPLE
+What is a mutual fund?,SIMPLE
+I want to know about credit limit.,SIMPLE
+Define IMPS.,SIMPLE
+Define minimum due.,SIMPLE
+Could you define RTGS for me?,SIMPLE
+What is the full form of MICR code?,SIMPLE
+What do you mean by nifty?,SIMPLE
+"Hey, what is CVV?",SIMPLE
+What exactly is HRA?,SIMPLE
+Tell me about a fixed deposit.,SIMPLE
+Can you explain what credit score is?,SIMPLE
+What do you mean by PAN card?,SIMPLE
+What exactly is GST?,SIMPLE
+I want to know about inflation.,SIMPLE
+What is CIBIL score?,SIMPLE
+Define IFSC code.,SIMPLE
+Tell me about ITR.,SIMPLE
+Can you explain what a debt fund is?,SIMPLE
+Give me a brief about a car loan.,SIMPLE
+Tell me about NEFT.,SIMPLE
+What exactly is IFSC code?,SIMPLE
+"Hey, what is inflation?",SIMPLE
+Tell me about trading account.,SIMPLE
+Define inflation.,SIMPLE
+Tell me about nifty.,SIMPLE
+What do you mean by EMI?,SIMPLE
+Define EMI.,SIMPLE
+"Hey, what is HRA?",SIMPLE
+"Hey, what is demat account?",SIMPLE
+Could you define LTA for me?,SIMPLE
+Give me a brief about a savings account.,SIMPLE
+Define PAN card.,SIMPLE
+What exactly is a bluechip fund?,SIMPLE
+Can you explain what LTA is?,SIMPLE
+Tell me about UPI.,SIMPLE
+Tell me about CVV.,SIMPLE
+Could you define a debt fund for me?,SIMPLE
+Define trading account.,SIMPLE
+Could you define minimum due for me?,SIMPLE
+What do you mean by trading account?,SIMPLE
+Could you define CVV for me?,SIMPLE
+What do you mean by UPI?,SIMPLE
+Define repo rate.,SIMPLE
+Can you explain what a fixed deposit is?,SIMPLE
+What do you mean by a mutual fund?,SIMPLE
+What is SIP?,SIMPLE
+What exactly is PAN card?,SIMPLE
+Tell me about IMPS.,SIMPLE
+Give me a brief about SIP.,SIMPLE
+I want to know about NPA.,SIMPLE
+Define MICR code.,SIMPLE
+Give me a brief about minimum due.,SIMPLE
+What is ITR?,SIMPLE
+Could you define a recurring deposit for me?,SIMPLE
+Can you explain what nifty is?,SIMPLE
+Tell me about a personal loan.,SIMPLE
+Tell me about CIBIL score.,SIMPLE
+Define credit score.,SIMPLE
+Can you explain what SIP is?,SIMPLE
+I want to know about credit score.,SIMPLE
+What exactly is an index fund?,SIMPLE
+What is a car loan?,SIMPLE
+Can you explain what trading account is?,SIMPLE
+What is NPA?,SIMPLE
+What do you mean by a liquid fund?,SIMPLE
+What exactly is SIP?,SIMPLE
+Can you explain what a recurring deposit is?,SIMPLE
+Tell me about SIP.,SIMPLE
+"Hey, what is sensex?",SIMPLE
+What exactly is trading account?,SIMPLE
+What is a savings account?,SIMPLE
+Can you explain what a savings account is?,SIMPLE
+Tell me about a car loan.,SIMPLE
+Give me a brief about an index fund.,SIMPLE
+What do you mean by SIP?,SIMPLE
+What exactly is credit score?,SIMPLE
+Give me a brief about GST.,SIMPLE
+Give me a brief about a mutual fund.,SIMPLE
+What exactly is a debt fund?,SIMPLE
+Give me a brief about a debt fund.,SIMPLE
+I want to know about Aadhar card link.,SIMPLE
+"Hey, what is KYC?",SIMPLE
+What exactly is minimum due?,SIMPLE
+Give me a brief about RTGS.,SIMPLE
+What are the pros and cons of term insurance vs health insurance?,MEDIUM
+Compare debit card and credit card.,MEDIUM
+What are the pros and cons of gold vs NPS?,MEDIUM
+How to improve my RD for better short term goals?,MEDIUM
+Should I choose RTGS or real estate for home loan?,MEDIUM
+Compare NSC and SIP.,MEDIUM
+Which is better for retirement: life insurance or PPF?,MEDIUM
+Should I choose KVP or UPI for home loan?,MEDIUM
+"Between life insurance and NEFT, what's more beneficial?",MEDIUM
+How to improve my credit card for better tax saving?,MEDIUM
+Compare real estate and NEFT.,MEDIUM
+"Between life insurance and health insurance, what's more beneficial?",MEDIUM
+Give me a comparison of gold and NEFT.,MEDIUM
+Give me a comparison of RTGS and NEFT.,MEDIUM
+How to improve my floating rate for better tax saving?,MEDIUM
+Compare KVP and RD.,MEDIUM
+How does life insurance affect home loan?,MEDIUM
+What is the difference between SIP and NSC?,MEDIUM
+Should I choose ELSS or fixed rate for education loan?,MEDIUM
+"Between debit card and FD, what's more beneficial?",MEDIUM
+Give me a comparison of PPF and SIP.,MEDIUM
+Compare fixed rate and life insurance.,MEDIUM
+How to improve my credit card for better retirement?,MEDIUM
+How to improve my health insurance for better child education?,MEDIUM
+Compare ELSS and gold.,MEDIUM
+Should I choose life insurance or KVP for short term goals?,MEDIUM
+How to improve my life insurance for better tax saving?,MEDIUM
+Give me a comparison of credit card and IMPS.,MEDIUM
+Which is better for emergency fund: PPF or UPI?,MEDIUM
+What are the pros and cons of KVP vs lump sum?,MEDIUM
+Which is better for medical emergencies: lump sum or gold?,MEDIUM
+How does IMPS affect long term investment?,MEDIUM
+Give me a comparison of credit card and gold.,MEDIUM
+Give me a comparison of NSC and UPI.,MEDIUM
+Should I choose RTGS or credit card for short term goals?,MEDIUM
+Should I choose gold or UPI for medical emergencies?,MEDIUM
+"Between NSC and SIP, what's more beneficial?",MEDIUM
+How to improve my SIP for better retirement?,MEDIUM
+How does credit card affect medical emergencies?,MEDIUM
+Give me a comparison of real estate and life insurance.,MEDIUM
+Give me a comparison of health insurance and debit card.,MEDIUM
+How does NSC affect emergency fund?,MEDIUM
+How does IMPS affect wealth creation?,MEDIUM
+"Between gold and RTGS, what's more beneficial?",MEDIUM
+Compare credit card and ELSS.,MEDIUM
+Should I choose ELSS or debit card for child education?,MEDIUM
+How does credit card affect tax saving?,MEDIUM
+Should I choose health insurance or floating rate for home loan?,MEDIUM
+How does RTGS affect child education?,MEDIUM
+Should I choose NSC or PPF for long term investment?,MEDIUM
+What is the difference between RD and KVP?,MEDIUM
+How does life insurance affect education loan?,MEDIUM
+How does SIP affect short term goals?,MEDIUM
+Compare RD and PPF.,MEDIUM
+Which is better for tax saving: PPF or NSC?,MEDIUM
+Which is better for wealth creation: SIP or life insurance?,MEDIUM
+"Between RD and real estate, what's more beneficial?",MEDIUM
+How to improve my FD for better retirement?,MEDIUM
+Compare NEFT and NSC.,MEDIUM
+Which is better for child education: FD or ELSS?,MEDIUM
+What is the difference between life insurance and real estate?,MEDIUM
+Give me a comparison of life insurance and UPI.,MEDIUM
+Which is better for wealth creation: floating rate or RD?,MEDIUM
+"Between lump sum and credit card, what's more beneficial?",MEDIUM
+"Between life insurance and real estate, what's more beneficial?",MEDIUM
+How to improve my credit card for better long term investment?,MEDIUM
+Which is better for retirement: health insurance or SIP?,MEDIUM
+"Between PPF and life insurance, what's more beneficial?",MEDIUM
+How does RTGS affect home loan?,MEDIUM
+What is the difference between UPI and NSC?,MEDIUM
+"Between RD and floating rate, what's more beneficial?",MEDIUM
+What is the difference between gold and FD?,MEDIUM
+Should I choose PPF or credit card for child education?,MEDIUM
+"Between credit card and PPF, what's more beneficial?",MEDIUM
+Which is better for home loan: real estate or RD?,MEDIUM
+How to improve my RD for better emergency fund?,MEDIUM
+How does NPS affect medical emergencies?,MEDIUM
+Which is better for home loan: health insurance or KVP?,MEDIUM
+Should I choose FD or gold for emergency fund?,MEDIUM
+How does credit card affect child education?,MEDIUM
+How to improve my ELSS for better medical emergencies?,MEDIUM
+"Between term insurance and real estate, what's more beneficial?",MEDIUM
+What is the difference between NEFT and health insurance?,MEDIUM
+Which is better for medical emergencies: term insurance or ELSS?,MEDIUM
+Give me a comparison of health insurance and floating rate.,MEDIUM
+Compare RD and SIP.,MEDIUM
+Which is better for medical emergencies: FD or debit card?,MEDIUM
+How to improve my UPI for better wealth creation?,MEDIUM
+Should I choose FD or SIP for emergency fund?,MEDIUM
+Give me a comparison of credit card and fixed rate.,MEDIUM
+Which is better for wealth creation: gold or PPF?,MEDIUM
+Compare credit card and debit card.,MEDIUM
+Which is better for wealth creation: RTGS or floating rate?,MEDIUM
+Should I choose health insurance or real estate for child education?,MEDIUM
+What is the difference between term insurance and NSC?,MEDIUM
+"Between debit card and RD, what's more beneficial?",MEDIUM
+"Between health insurance and FD, what's more beneficial?",MEDIUM
+What are the pros and cons of KVP vs NEFT?,MEDIUM
+How to improve my NEFT for better retirement?,MEDIUM
+How does RTGS affect retirement?,MEDIUM
+How to improve my health insurance for better medical emergencies?,MEDIUM
+Give me a comparison of RD and ELSS.,MEDIUM
+Compare NPS and PPF.,MEDIUM
+Should I choose lump sum or credit card for short term goals?,MEDIUM
+What are the pros and cons of real estate vs fixed rate?,MEDIUM
+Should I choose IMPS or KVP for retirement?,MEDIUM
+How does credit card affect emergency fund?,MEDIUM
+Should I choose credit card or lump sum for short term goals?,MEDIUM
+What is the difference between debit card and credit card?,MEDIUM
+How to improve my debit card for better home loan?,MEDIUM
+Give me a comparison of RD and real estate.,MEDIUM
+"Between UPI and floating rate, what's more beneficial?",MEDIUM
+Give me a comparison of IMPS and FD.,MEDIUM
+What are the pros and cons of health insurance vs UPI?,MEDIUM
+How does IMPS affect retirement?,MEDIUM
+Give me a comparison of FD and lump sum.,MEDIUM
+What is the difference between lump sum and RTGS?,MEDIUM
+Compare RD and health insurance.,MEDIUM
+How does FD affect education loan?,MEDIUM
+Which is better for long term investment: SIP or health insurance?,MEDIUM
+How does floating rate affect long term investment?,MEDIUM
+Compare IMPS and debit card.,MEDIUM
+How to improve my debit card for better long term investment?,MEDIUM
+Should I choose NSC or debit card for long term investment?,MEDIUM
+Should I choose RTGS or FD for wealth creation?,MEDIUM
+What are the pros and cons of NEFT vs KVP?,MEDIUM
+How to improve my credit card for better wealth creation?,MEDIUM
+Compare gold and UPI.,MEDIUM
+How does SIP affect emergency fund?,MEDIUM
+Should I choose SIP or FD for education loan?,MEDIUM
+Which is better for wealth creation: FD or PPF?,MEDIUM
+What are the pros and cons of ELSS vs debit card?,MEDIUM
+"Between life insurance and RD, what's more beneficial?",MEDIUM
+Compare fixed rate and SIP.,MEDIUM
+Should I choose fixed rate or UPI for emergency fund?,MEDIUM
+Give me a comparison of ELSS and SIP.,MEDIUM
+What are the pros and cons of floating rate vs PPF?,MEDIUM
+Which is better for home loan: lump sum or NPS?,MEDIUM
+Should I choose IMPS or RTGS for wealth creation?,MEDIUM
+How does RD affect emergency fund?,MEDIUM
+How does term insurance affect short term goals?,MEDIUM
+Give me a comparison of FD and credit card.,MEDIUM
+What is the difference between gold and fixed rate?,MEDIUM
+"Between credit card and KVP, what's more beneficial?",MEDIUM
+Should I choose life insurance or real estate for retirement?,MEDIUM
+Give me a comparison of gold and UPI.,MEDIUM
+How does NSC affect tax saving?,MEDIUM
+What is the difference between NSC and IMPS?,MEDIUM
+Should I choose NEFT or term insurance for medical emergencies?,MEDIUM
+What is the difference between FD and NPS?,MEDIUM
+What happens in edge cases regarding crypto taxation guidelines by CBDT and 1% TDS applicability?,COMPLEX
+I need a detailed analysis of IRDAI guidelines for claim settlement ratios and grace periods.,COMPLEX
+What are the specific clauses related to GST rules for freelance software developers earning foreign income?,COMPLEX
+What are the specific clauses related to dividend stripping rules under Income Tax Act Section 94?,COMPLEX
+I need a detailed analysis of crypto taxation guidelines by CBDT and 1% TDS applicability.,COMPLEX
+What happens in edge cases regarding regulations on reverse mortgage loans for senior citizens by NHB?,COMPLEX
+Could you simplify the SEBI FPI regulations?,COMPLEX
+How does tax implications of switching mutual fund schemes before 3 years affect compliance requirements?,COMPLEX
+What happens in edge cases regarding IRDAI guidelines for claim settlement ratios and grace periods?,COMPLEX
+What happens in edge cases regarding DTAA provisions between India and US for dividend income?,COMPLEX
+What happens in edge cases regarding new vs old tax regime deduction limits under Section 115BAC?,COMPLEX
+I need a detailed analysis of GST rules for freelance software developers earning foreign income.,COMPLEX
+What happens in edge cases regarding tax implications of switching mutual fund schemes before 3 years?,COMPLEX
+Explain dividend stripping rules under Income Tax Act Section 94 in detail.,COMPLEX
+What happens in edge cases regarding SEBI FPI regulations?,COMPLEX
+Explain tax implications of switching mutual fund schemes before 3 years in detail.,COMPLEX
+What are the computation of STCG vs LTCG on debt mutual funds post 2023 amendment and how do they interact?,COMPLEX
+I need a detailed analysis of impact of repo rate reduction on bond yields and equity valuation.,COMPLEX
+I need a detailed analysis of SEBI FPI regulations.,COMPLEX
+What are the specific clauses related to IRDAI guidelines for claim settlement ratios and grace periods?,COMPLEX
+Give me a comprehensive guide on capital gains tax on ESOPs for unlisted startups.,COMPLEX
+Can you break down the Basel III norms for Indian banks capital adequacy?,COMPLEX
+What are the dividend stripping rules under Income Tax Act Section 94 and how do they interact?,COMPLEX
+Could you simplify the dividend stripping rules under Income Tax Act Section 94?,COMPLEX
+Can you break down the tax implications of switching mutual fund schemes before 3 years?,COMPLEX
+Explain regulations on reverse mortgage loans for senior citizens by NHB in detail.,COMPLEX
+Give me a comprehensive guide on GST rules for freelance software developers earning foreign income.,COMPLEX
+What are the specific clauses related to tax implications of switching mutual fund schemes before 3 years?,COMPLEX
+What are the specific clauses related to DTAA provisions between India and US for dividend income?,COMPLEX
+Could you simplify the capital gains tax on ESOPs for unlisted startups?,COMPLEX
+How does SEBI rules for algorithmic trading and co-location facilities affect compliance requirements?,COMPLEX
+Explain FEMA regulations for NRI home loan repayment in detail.,COMPLEX
+Can you break down the GST rules for freelance software developers earning foreign income?,COMPLEX
+What are the impact of repo rate reduction on bond yields and equity valuation and how do they interact?,COMPLEX
+Can you break down the computation of STCG vs LTCG on debt mutual funds post 2023 amendment?,COMPLEX
+Could you simplify the IRDAI guidelines for claim settlement ratios and grace periods?,COMPLEX
+Give me a comprehensive guide on FEMA regulations for NRI home loan repayment.,COMPLEX
+What are the specific clauses related to regulations on reverse mortgage loans for senior citizens by NHB?,COMPLEX
+Give me a comprehensive guide on crypto taxation guidelines by CBDT and 1% TDS applicability.,COMPLEX
+What happens in edge cases regarding impact of repo rate reduction on bond yields and equity valuation?,COMPLEX
+What are the FEMA regulations for NRI home loan repayment and how do they interact?,COMPLEX
+Could you simplify the tax implications of switching mutual fund schemes before 3 years?,COMPLEX
+What are the specific clauses related to impact of repo rate reduction on bond yields and equity valuation?,COMPLEX
+I need a detailed analysis of capital gains tax on ESOPs for unlisted startups.,COMPLEX
+Can you break down the SEBI rules for algorithmic trading and co-location facilities?,COMPLEX
+What are the capital gains tax on ESOPs for unlisted startups and how do they interact?,COMPLEX
+Give me a comprehensive guide on tax implications of switching mutual fund schemes before 3 years.,COMPLEX
+I need a detailed analysis of DTAA provisions between India and US for dividend income.,COMPLEX
+Could you simplify the LRS limits for overseas investing and TCS implications?,COMPLEX
+What are the specific clauses related to capital gains tax on ESOPs for unlisted startups?,COMPLEX
+What happens in edge cases regarding GST rules for freelance software developers earning foreign income?,COMPLEX
+Can you break down the IRDAI guidelines for claim settlement ratios and grace periods?,COMPLEX
+Explain crypto taxation guidelines by CBDT and 1% TDS applicability in detail.,COMPLEX
+What are the RBI guidelines on NPA classification for MSMEs and how do they interact?,COMPLEX
+Give me a comprehensive guide on SEBI rules for algorithmic trading and co-location facilities.,COMPLEX
+What are the DTAA provisions between India and US for dividend income and how do they interact?,COMPLEX
+Give me a comprehensive guide on LRS limits for overseas investing and TCS implications.,COMPLEX
+Explain angel tax implications for angel investors providing seed funding in detail.,COMPLEX
+What happens in edge cases regarding LRS limits for overseas investing and TCS implications?,COMPLEX
+What are the specific clauses related to new vs old tax regime deduction limits under Section 115BAC?,COMPLEX
+I need a detailed analysis of computation of STCG vs LTCG on debt mutual funds post 2023 amendment.,COMPLEX
+How does impact of repo rate reduction on bond yields and equity valuation affect compliance requirements?,COMPLEX
+Could you simplify the RBI guidelines on NPA classification for MSMEs?,COMPLEX
+Could you simplify the computation of STCG vs LTCG on debt mutual funds post 2023 amendment?,COMPLEX
+How does crypto taxation guidelines by CBDT and 1% TDS applicability affect compliance requirements?,COMPLEX
+Explain LRS limits for overseas investing and TCS implications in detail.,COMPLEX
+I need a detailed analysis of tax implications of switching mutual fund schemes before 3 years.,COMPLEX
+Can you break down the RBI guidelines on NPA classification for MSMEs?,COMPLEX
+What are the regulations on reverse mortgage loans for senior citizens by NHB and how do they interact?,COMPLEX
+Explain new vs old tax regime deduction limits under Section 115BAC in detail.,COMPLEX
+What happens in edge cases regarding RBI guidelines on NPA classification for MSMEs?,COMPLEX
+What are the crypto taxation guidelines by CBDT and 1% TDS applicability and how do they interact?,COMPLEX
+What are the SEBI rules for algorithmic trading and co-location facilities and how do they interact?,COMPLEX
+I need a detailed analysis of new vs old tax regime deduction limits under Section 115BAC.,COMPLEX
+Could you simplify the FEMA regulations for NRI home loan repayment?,COMPLEX
+How does regulations on reverse mortgage loans for senior citizens by NHB affect compliance requirements?,COMPLEX
+How does DTAA provisions between India and US for dividend income affect compliance requirements?,COMPLEX
+What are the specific clauses related to computation of STCG vs LTCG on debt mutual funds post 2023 amendment?,COMPLEX
+Could you simplify the Basel III norms for Indian banks capital adequacy?,COMPLEX
+How does Basel III norms for Indian banks capital adequacy affect compliance requirements?,COMPLEX
+What are the new vs old tax regime deduction limits under Section 115BAC and how do they interact?,COMPLEX
+Could you simplify the impact of repo rate reduction on bond yields and equity valuation?,COMPLEX
+What happens in edge cases regarding capital gains tax on ESOPs for unlisted startups?,COMPLEX
+What happens in edge cases regarding FEMA regulations for NRI home loan repayment?,COMPLEX
+How does dividend stripping rules under Income Tax Act Section 94 affect compliance requirements?,COMPLEX
+Explain Basel III norms for Indian banks capital adequacy in detail.,COMPLEX
+What are the specific clauses related to FEMA regulations for NRI home loan repayment?,COMPLEX
+Explain computation of STCG vs LTCG on debt mutual funds post 2023 amendment in detail.,COMPLEX
+Explain GST rules for freelance software developers earning foreign income in detail.,COMPLEX
+Can you break down the capital gains tax on ESOPs for unlisted startups?,COMPLEX
+Could you simplify the GST rules for freelance software developers earning foreign income?,COMPLEX
+Explain DTAA provisions between India and US for dividend income in detail.,COMPLEX
+Could you simplify the SEBI rules for algorithmic trading and co-location facilities?,COMPLEX
+Give me a comprehensive guide on RBI guidelines on NPA classification for MSMEs.,COMPLEX
+Could you simplify the angel tax implications for angel investors providing seed funding?,COMPLEX
+What are the specific clauses related to SEBI rules for algorithmic trading and co-location facilities?,COMPLEX
+Give me a comprehensive guide on computation of STCG vs LTCG on debt mutual funds post 2023 amendment.,COMPLEX
+Explain SEBI rules for algorithmic trading and co-location facilities in detail.,COMPLEX
+Explain RBI guidelines on NPA classification for MSMEs in detail.,COMPLEX
+How does FEMA regulations for NRI home loan repayment affect compliance requirements?,COMPLEX
+What are the specific clauses related to SEBI FPI regulations?,COMPLEX
+Can you break down the angel tax implications for angel investors providing seed funding?,COMPLEX
+What are the specific clauses related to angel tax implications for angel investors providing seed funding?,COMPLEX
+What are the Basel III norms for Indian banks capital adequacy and how do they interact?,COMPLEX
+How does IRDAI guidelines for claim settlement ratios and grace periods affect compliance requirements?,COMPLEX
+Can you break down the SEBI FPI regulations?,COMPLEX
+Explain SEBI FPI regulations in detail.,COMPLEX
+Can you break down the new vs old tax regime deduction limits under Section 115BAC?,COMPLEX
+Can you break down the DTAA provisions between India and US for dividend income?,COMPLEX
+What are the specific clauses related to RBI guidelines on NPA classification for MSMEs?,COMPLEX
+Give me a comprehensive guide on Basel III norms for Indian banks capital adequacy.,COMPLEX
+How does computation of STCG vs LTCG on debt mutual funds post 2023 amendment affect compliance requirements?,COMPLEX
+Could you simplify the regulations on reverse mortgage loans for senior citizens by NHB?,COMPLEX
+What are the SEBI FPI regulations and how do they interact?,COMPLEX
+What happens in edge cases regarding angel tax implications for angel investors providing seed funding?,COMPLEX
+Can you break down the impact of repo rate reduction on bond yields and equity valuation?,COMPLEX
+Could you simplify the new vs old tax regime deduction limits under Section 115BAC?,COMPLEX
+Explain IRDAI guidelines for claim settlement ratios and grace periods in detail.,COMPLEX
+How does new vs old tax regime deduction limits under Section 115BAC affect compliance requirements?,COMPLEX
+What are the specific clauses related to crypto taxation guidelines by CBDT and 1% TDS applicability?,COMPLEX
+Give me a comprehensive guide on impact of repo rate reduction on bond yields and equity valuation.,COMPLEX
+Give me a comprehensive guide on new vs old tax regime deduction limits under Section 115BAC.,COMPLEX
+How does SEBI FPI regulations affect compliance requirements?,COMPLEX
+Give me a comprehensive guide on DTAA provisions between India and US for dividend income.,COMPLEX
+How does angel tax implications for angel investors providing seed funding affect compliance requirements?,COMPLEX
+Give me a comprehensive guide on angel tax implications for angel investors providing seed funding.,COMPLEX
+Can you break down the LRS limits for overseas investing and TCS implications?,COMPLEX
+What happens in edge cases regarding dividend stripping rules under Income Tax Act Section 94?,COMPLEX
+What are the specific clauses related to Basel III norms for Indian banks capital adequacy?,COMPLEX
+I need a detailed analysis of LRS limits for overseas investing and TCS implications.,COMPLEX
+I need a detailed analysis of regulations on reverse mortgage loans for senior citizens by NHB.,COMPLEX
+How does capital gains tax on ESOPs for unlisted startups affect compliance requirements?,COMPLEX
+Explain capital gains tax on ESOPs for unlisted startups in detail.,COMPLEX
+How does GST rules for freelance software developers earning foreign income affect compliance requirements?,COMPLEX
+What are the tax implications of switching mutual fund schemes before 3 years and how do they interact?,COMPLEX
+What happens in edge cases regarding computation of STCG vs LTCG on debt mutual funds post 2023 amendment?,COMPLEX
+Explain impact of repo rate reduction on bond yields and equity valuation in detail.,COMPLEX
+I need a detailed analysis of dividend stripping rules under Income Tax Act Section 94.,COMPLEX
+Can you break down the FEMA regulations for NRI home loan repayment?,COMPLEX
+I need a detailed analysis of SEBI rules for algorithmic trading and co-location facilities.,COMPLEX
+Can you break down the regulations on reverse mortgage loans for senior citizens by NHB?,COMPLEX
+What are the LRS limits for overseas investing and TCS implications and how do they interact?,COMPLEX
+What are the GST rules for freelance software developers earning foreign income and how do they interact?,COMPLEX
+Give me a comprehensive guide on SEBI FPI regulations.,COMPLEX
+Can you break down the dividend stripping rules under Income Tax Act Section 94?,COMPLEX
+Could you simplify the crypto taxation guidelines by CBDT and 1% TDS applicability?,COMPLEX
+What happens in edge cases regarding Basel III norms for Indian banks capital adequacy?,COMPLEX
+How does RBI guidelines on NPA classification for MSMEs affect compliance requirements?,COMPLEX
+I need a detailed analysis of FEMA regulations for NRI home loan repayment.,COMPLEX
+Could you simplify the DTAA provisions between India and US for dividend income?,COMPLEX

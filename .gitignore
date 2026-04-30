@@ -1,0 +1,69 @@
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# OS / Editor / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node.js / Dashboard
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.venv/
+venv/
+
+# Go
+/gate/gate
+/gate/gate.exe
+*.test
+
+# Data & Databases
+*.duckdb
+*.duckdb.wal
+pipeline/data/
+!pipeline/data/.keep
+
+# Logs & Outputs
+*.log
+out.txt
+out2.txt
+
+# Machine Learning / AI Model Checkpoints 
+*.safetensors
+*.pth
+*.pt
+pipeline/classifier/model/
+pipeline/classifier/results/

@@ -1,0 +1,6996 @@
+{
+  "summary": {
+    "total_queries": 997,
+    "l0_hits": 741,
+    "l1_hits": 247,
+    "l2_hits": 3,
+    "misses": 6,
+    "hit_rate": 99.39819458375125,
+    "cost_saved_usd": 4.31768625,
+    "avg_latency_all": 34.26479438314945,
+    "avg_latency_hits": 12.590312815338043,
+    "avg_latency_misses": 3614.1666666666665,
+    "latency_reduction": 99.05193098317318
+  },
+  "results": [
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 16.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 0.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 0.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 16.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 8.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 9.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 10.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 8.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 39.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 7.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 16.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 0.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 0.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "What is EMI?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041400000000000005,
+      "response_length": 1092
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 17.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 0.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 8.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 41.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 8.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Define EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0041325,
+      "response_length": 1092
+    },
+    {
+      "query": "What is equated monthly installment?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0076500000000000005,
+      "response_length": 2004
+    },
+    {
+      "query": "Explain EMI",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00413625,
+      "response_length": 1092
+    },
+    {
+      "query": "What does EMI mean?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.00387,
+      "response_length": 1012
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 8%",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 41.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 8%",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 37.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 40 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 50 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 8%",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 57.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 10 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 15 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 20 lakh for 20 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0025275000000000002,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 5 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 8%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 8.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 9%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00253125,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 9.5%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00253875,
+      "response_length": 626
+    },
+    {
+      "query": "Calculate EMI on 30 lakh for 10 years at 10%",
+      "cache_tier": "L1_FINGERPRINT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.002535,
+      "response_length": 626
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L2_SEMANTIC",
+      "latency_ms": 363.0,
+      "cost_saved_usd": 0.0036712499999999996,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L2_SEMANTIC",
+      "latency_ms": 43.0,
+      "cost_saved_usd": 0.005921249999999999,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L2_SEMANTIC",
+      "latency_ms": 38.0,
+      "cost_saved_usd": 0.0008512499999999999,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "MISS",
+      "latency_ms": 4307.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "MISS",
+      "latency_ms": 3475.0,
+      "cost_saved_usd": 0.006453749999999999,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "MISS",
+      "latency_ms": 3364.0,
+      "cost_saved_usd": 0.005444999999999999,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "MISS",
+      "latency_ms": 3702.0,
+      "cost_saved_usd": 0.010365,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "MISS",
+      "latency_ms": 3403.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "MISS",
+      "latency_ms": 3434.0,
+      "cost_saved_usd": 0.00700125,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 34.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 18.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 13.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 7.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 12.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 7.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 7.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 46.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 27.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 29.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 44.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 8.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 7.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 18.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 1.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 9359.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 6.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 11.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 75.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is NPS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.005445,
+      "response_length": 1440
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 4.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 5.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is repo rate?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 59.0,
+      "cost_saved_usd": 0.00367125,
+      "response_length": 961
+    },
+    {
+      "query": "What is CIBIL score?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 7.0,
+      "cost_saved_usd": 0.00592125,
+      "response_length": 1559
+    },
+    {
+      "query": "What is SIP?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 2.0,
+      "cost_saved_usd": 0.00085125,
+      "response_length": 215
+    },
+    {
+      "query": "What is PPF?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.0053475,
+      "response_length": 1414
+    },
+    {
+      "query": "What is ELSS?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 48.0,
+      "cost_saved_usd": 0.00646125,
+      "response_length": 1708
+    },
+    {
+      "query": "What is mutual fund?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.010365000000000001,
+      "response_length": 2744
+    },
+    {
+      "query": "What is NAV?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 11.0,
+      "cost_saved_usd": 0.00477,
+      "response_length": 1260
+    },
+    {
+      "query": "What is home loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 21.0,
+      "cost_saved_usd": 0.0070012500000000005,
+      "response_length": 1849
+    },
+    {
+      "query": "What is personal loan?",
+      "cache_tier": "L0_EXACT",
+      "latency_ms": 3.0,
+      "cost_saved_usd": 0.00744375,
+      "response_length": 1963
+    }
+  ]
+}
